@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-02T12:02:27.030Z",
+  "lastUpdated": "2026-12-03T16:10:04.676Z",
   "totals": {
-    "downloads": 814
+    "downloads": 824
   },
   "apps": [
     {
@@ -27,15 +27,11 @@
         "ratingCount": 2
       },
       "downloads": {
-        "total": 381,
+        "total": 385,
         "priorToSeries": 86,
-        "last7Days": 14,
-        "last30Days": 52,
+        "last7Days": 15,
+        "last30Days": 56,
         "daily": [
-          {
-            "date": "2026-09-03",
-            "units": 0
-          },
           {
             "date": "2026-09-04",
             "units": 1
@@ -390,22 +386,26 @@
           },
           {
             "date": "2026-12-01",
-            "units": 0
+            "units": 2
+          },
+          {
+            "date": "2026-12-02",
+            "units": 2
           }
         ]
       },
       "redownloads": {
-        "total": 87
+        "total": 89
       },
       "devices": {
-        "iPhone": 349,
+        "iPhone": 353,
         "iPad": 18,
         "Desktop": 14
       },
       "countries": {
-        "US": 146,
+        "US": 147,
         "GB": 81,
-        "FR": 45,
+        "FR": 47,
         "CA": 28,
         "AU": 20,
         "IN": 6,
@@ -413,14 +413,15 @@
         "BE": 6,
         "CH": 5,
         "MA": 5,
+        "DE": 4,
         "RU": 3,
         "IE": 3,
-        "DE": 3,
+        "SG": 2,
         "JP": 2,
         "NO": 2,
         "KR": 2,
         "CN": 2,
-        "SG": 2,
+        "IQ": 1,
         "KZ": 1,
         "DZ": 1,
         "SE": 1,
@@ -430,7 +431,6 @@
         "ML": 1,
         "NG": 1,
         "CO": 1,
-        "IQ": 1,
         "CG": 1,
         "GA": 1,
         "HK": 1,
@@ -479,11 +479,11 @@
         },
         {
           "month": "2026-12",
-          "units": 0
+          "units": 4
         }
       ],
       "updates": {
-        "total": 440
+        "total": 442
       },
       "activeDevices": null,
       "usage": {
@@ -548,15 +548,11 @@
         "ratingCount": 1
       },
       "downloads": {
-        "total": 238,
+        "total": 243,
         "priorToSeries": 0,
-        "last7Days": 16,
-        "last30Days": 86,
+        "last7Days": 18,
+        "last30Days": 88,
         "daily": [
-          {
-            "date": "2026-09-03",
-            "units": 1
-          },
           {
             "date": "2026-09-04",
             "units": 2
@@ -911,7 +907,11 @@
           },
           {
             "date": "2026-12-01",
-            "units": 0
+            "units": 4
+          },
+          {
+            "date": "2026-12-02",
+            "units": 1
           }
         ]
       },
@@ -919,35 +919,44 @@
         "total": 23
       },
       "devices": {
-        "iPhone": 220,
+        "iPhone": 225,
         "iPad": 15,
         "Desktop": 3
       },
       "countries": {
-        "FR": 73,
+        "FR": 75,
         "US": 35,
         "SN": 26,
-        "SA": 8,
+        "SA": 9,
         "CI": 8,
         "MA": 6,
-        "CA": 5,
-        "GH": 5,
+        "AE": 6,
         "BE": 5,
         "NG": 5,
-        "AE": 5,
+        "CA": 5,
+        "GH": 5,
         "IQ": 4,
-        "NE": 3,
-        "MR": 3,
-        "DZ": 3,
         "EG": 3,
         "JO": 3,
-        "BJ": 3,
         "QA": 3,
+        "MR": 3,
+        "NE": 3,
+        "DZ": 3,
+        "BJ": 3,
+        "CD": 2,
         "OM": 2,
         "ML": 2,
         "GM": 2,
         "MY": 2,
-        "CD": 2,
+        "ID": 1,
+        "SG": 1,
+        "LK": 1,
+        "NL": 1,
+        "CH": 1,
+        "MG": 1,
+        "KE": 1,
+        "TR": 1,
+        "GB": 1,
         "NZ": 1,
         "TN": 1,
         "CM": 1,
@@ -961,15 +970,7 @@
         "XK": 1,
         "KG": 1,
         "DK": 1,
-        "NL": 1,
-        "MG": 1,
-        "KE": 1,
-        "ID": 1,
-        "TR": 1,
-        "CH": 1,
-        "SG": 1,
-        "GB": 1,
-        "LK": 1
+        "MK": 1
       },
       "monthly": [
         {
@@ -1002,11 +1003,11 @@
         },
         {
           "month": "2026-12",
-          "units": 0
+          "units": 5
         }
       ],
       "updates": {
-        "total": 282
+        "total": 283
       },
       "activeDevices": null,
       "usage": {
@@ -1045,7 +1046,7 @@
             "date": "2026-11-29",
             "sessions": 9,
             "deviceCountSum": 5,
-            "processingDate": "2026-12-02",
+            "processingDate": "2026-12-03",
             "provisional": true
           }
         ],
@@ -1098,15 +1099,11 @@
         "ratingCount": 0
       },
       "downloads": {
-        "total": 181,
+        "total": 182,
         "priorToSeries": 0,
         "last7Days": 8,
         "last30Days": 59,
         "daily": [
-          {
-            "date": "2026-09-03",
-            "units": 0
-          },
           {
             "date": "2026-09-04",
             "units": 1
@@ -1462,6 +1459,10 @@
           {
             "date": "2026-12-01",
             "units": 0
+          },
+          {
+            "date": "2026-12-02",
+            "units": 1
           }
         ]
       },
@@ -1469,25 +1470,30 @@
         "total": 0
       },
       "devices": {
-        "Desktop": 181
+        "Desktop": 182
       },
       "countries": {
+        "US": 39,
         "FR": 39,
-        "US": 38,
         "CN": 17,
         "BE": 16,
         "IN": 12,
         "JP": 7,
         "GB": 4,
+        "CH": 4,
         "ES": 4,
         "DE": 4,
         "CA": 4,
-        "CH": 4,
         "PL": 3,
         "NL": 2,
         "RU": 2,
         "AU": 2,
         "TN": 2,
+        "MG": 1,
+        "MY": 1,
+        "GR": 1,
+        "HK": 1,
+        "AT": 1,
         "BR": 1,
         "BJ": 1,
         "RO": 1,
@@ -1503,12 +1509,7 @@
         "VN": 1,
         "DK": 1,
         "IT": 1,
-        "UZ": 1,
-        "GR": 1,
-        "HK": 1,
-        "MY": 1,
-        "AT": 1,
-        "MG": 1
+        "UZ": 1
       },
       "monthly": [
         {
@@ -1545,11 +1546,11 @@
         },
         {
           "month": "2026-12",
-          "units": 0
+          "units": 1
         }
       ],
       "updates": {
-        "total": 77
+        "total": 78
       },
       "activeDevices": null,
       "usage": {
@@ -1595,10 +1596,6 @@
         "last7Days": 1,
         "last30Days": 10,
         "daily": [
-          {
-            "date": "2026-09-03",
-            "units": 0
-          },
           {
             "date": "2026-09-04",
             "units": 0
@@ -1954,6 +1951,10 @@
           {
             "date": "2026-12-01",
             "units": 0
+          },
+          {
+            "date": "2026-12-02",
+            "units": 0
           }
         ]
       },
@@ -1966,12 +1967,12 @@
         "Desktop": 1
       },
       "countries": {
-        "FR": 3,
         "MT": 3,
-        "US": 1,
-        "JP": 1,
+        "FR": 3,
         "TN": 1,
-        "MA": 1
+        "MA": 1,
+        "US": 1,
+        "JP": 1
       },
       "monthly": [
         {
@@ -2022,10 +2023,6 @@
         "last7Days": 0,
         "last30Days": 1,
         "daily": [
-          {
-            "date": "2026-09-03",
-            "units": 0
-          },
           {
             "date": "2026-09-04",
             "units": 0
@@ -2381,6 +2378,10 @@
           {
             "date": "2026-12-01",
             "units": 0
+          },
+          {
+            "date": "2026-12-02",
+            "units": 0
           }
         ]
       },
@@ -2391,10 +2392,10 @@
         "Desktop": 4
       },
       "countries": {
+        "DK": 1,
         "ES": 1,
         "US": 1,
-        "FR": 1,
-        "DK": 1
+        "FR": 1
       },
       "monthly": [
         {
