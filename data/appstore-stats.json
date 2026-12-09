@@ -1,41 +1,21 @@
 {
-  "lastUpdated": "2026-12-08T03:15:58.335Z",
+  "lastUpdated": "2026-12-09T00:26:08.120Z",
   "totals": {
-    "downloads": 853
+    "downloads": 785
   },
   "apps": [
     {
       "id": "6740041173",
       "name": "Salt Scan: Sodium Tracker",
       "bundleId": "com.tadevv.SaltScan",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/5e/7f/a45e7fdf-d76b-626a-33fb-d4c40392a8b2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "meta": {
-        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/5e/7f/a45e7fdf-d76b-626a-33fb-d4c40392a8b2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-        "releaseDate": "2025-01-12",
-        "version": "1.0.0",
-        "versionDate": "2026-11-21",
-        "genre": "Health & Fitness",
-        "languages": [
-          "AR",
-          "EN",
-          "FR",
-          "ES"
-        ],
-        "minimumOsVersion": "18.0",
-        "sizeBytes": 22411264,
-        "rating": 2.5,
-        "ratingCount": 2
-      },
+      "iconUrl": null,
+      "meta": null,
       "downloads": {
-        "total": 399,
-        "priorToSeries": 86,
-        "last7Days": 18,
-        "last30Days": 66,
+        "total": 316,
+        "priorToSeries": 0,
+        "last7Days": 19,
+        "last30Days": 67,
         "daily": [
-          {
-            "date": "2026-09-09",
-            "units": 3
-          },
           {
             "date": "2026-09-10",
             "units": 8
@@ -390,34 +370,36 @@
           },
           {
             "date": "2026-12-07",
+            "units": 3
+          },
+          {
+            "date": "2026-12-08",
             "units": 0
           }
         ]
       },
       "redownloads": {
-        "total": 92
+        "total": 80
       },
       "devices": {
-        "iPhone": 367,
-        "iPad": 18,
-        "Desktop": 14
+        "iPhone": 291,
+        "iPad": 13,
+        "Desktop": 12
       },
       "countries": {
-        "US": 154,
-        "GB": 81,
-        "FR": 49,
-        "CA": 28,
-        "AU": 20,
-        "SA": 8,
-        "IN": 6,
-        "BE": 6,
-        "CH": 5,
-        "MA": 5,
+        "US": 130,
+        "GB": 68,
+        "FR": 34,
+        "CA": 24,
+        "AU": 16,
+        "CH": 4,
         "IE": 4,
         "DE": 4,
-        "RU": 3,
+        "SA": 4,
         "CN": 3,
         "SG": 2,
+        "MA": 2,
+        "RU": 2,
         "JP": 2,
         "NO": 2,
         "KR": 2,
@@ -426,15 +408,13 @@
         "KZ": 1,
         "DZ": 1,
         "SE": 1,
+        "IN": 1,
         "NL": 1,
         "ES": 1,
         "AR": 1,
         "ML": 1,
-        "NG": 1,
-        "CG": 1,
-        "GA": 1,
-        "HK": 1,
-        "NZ": 1
+        "BE": 1,
+        "NG": 1
       },
       "monthly": [
         {
@@ -479,11 +459,11 @@
         },
         {
           "month": "2026-12",
-          "units": 18
+          "units": 21
         }
       ],
       "updates": {
-        "total": 443
+        "total": 379
       },
       "activeDevices": null,
       "usage": {
@@ -501,8 +481,8 @@
             "date": "2026-12-03",
             "sessions": 12,
             "deviceCountSum": 5,
-            "processingDate": "2026-12-07",
-            "provisional": true
+            "processingDate": "2026-12-08",
+            "provisional": false
           }
         ],
         "weekly": [
@@ -544,33 +524,14 @@
       "id": "6768824373",
       "name": "Munajat — Dhikr & Dua",
       "bundleId": "com.tadevv.munajat",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/04/11/5404111b-5315-bb1e-9287-633c0461e970/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "meta": {
-        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/04/11/5404111b-5315-bb1e-9287-633c0461e970/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-        "releaseDate": "2026-05-26",
-        "version": "1.5.0",
-        "versionDate": "2026-11-18",
-        "genre": "Lifestyle",
-        "languages": [
-          "AR",
-          "EN",
-          "FR"
-        ],
-        "minimumOsVersion": "17.0",
-        "sizeBytes": 11192320,
-        "rating": 5,
-        "ratingCount": 1
-      },
+      "iconUrl": null,
+      "meta": null,
       "downloads": {
-        "total": 253,
+        "total": 255,
         "priorToSeries": 0,
-        "last7Days": 15,
-        "last30Days": 83,
+        "last7Days": 13,
+        "last30Days": 82,
         "daily": [
-          {
-            "date": "2026-09-09",
-            "units": 2
-          },
           {
             "date": "2026-09-10",
             "units": 5
@@ -925,6 +886,10 @@
           },
           {
             "date": "2026-12-07",
+            "units": 2
+          },
+          {
+            "date": "2026-12-08",
             "units": 0
           }
         ]
@@ -933,15 +898,15 @@
         "total": 23
       },
       "devices": {
-        "iPhone": 234,
+        "iPhone": 236,
         "iPad": 16,
         "Desktop": 3
       },
       "countries": {
-        "FR": 78,
+        "FR": 79,
         "US": 36,
         "SN": 28,
-        "CI": 9,
+        "CI": 10,
         "SA": 9,
         "MA": 7,
         "AE": 6,
@@ -1017,11 +982,11 @@
         },
         {
           "month": "2026-12",
-          "units": 15
+          "units": 17
         }
       ],
       "updates": {
-        "total": 288
+        "total": 289
       },
       "activeDevices": null,
       "usage": {
@@ -1096,32 +1061,14 @@
       "id": "6761739430",
       "name": "MirrorKit – Screen Mirroring",
       "bundleId": "com.achraftrabelsi.MirrorKit",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/18/1b/2f181b44-7edc-b17b-087c-29c091d844c7/AppIcon-0-0-85-220-0-6-0-2x.png/100x100bb.png",
-      "meta": {
-        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/18/1b/2f181b44-7edc-b17b-087c-29c091d844c7/AppIcon-0-0-85-220-0-6-0-2x.png/100x100bb.png",
-        "releaseDate": "2026-04-24",
-        "version": "1.3.0",
-        "versionDate": "2026-11-16",
-        "genre": "Utilities",
-        "languages": [
-          "EN",
-          "FR"
-        ],
-        "minimumOsVersion": "14.0",
-        "sizeBytes": 1631034,
-        "rating": 0,
-        "ratingCount": 0
-      },
+      "iconUrl": null,
+      "meta": null,
       "downloads": {
-        "total": 184,
+        "total": 197,
         "priorToSeries": 0,
-        "last7Days": 3,
-        "last30Days": 53,
+        "last7Days": 16,
+        "last30Days": 65,
         "daily": [
-          {
-            "date": "2026-09-09",
-            "units": 1
-          },
           {
             "date": "2026-09-10",
             "units": 2
@@ -1476,6 +1423,10 @@
           },
           {
             "date": "2026-12-07",
+            "units": 13
+          },
+          {
+            "date": "2026-12-08",
             "units": 0
           }
         ]
@@ -1484,24 +1435,25 @@
         "total": 0
       },
       "devices": {
-        "Desktop": 184
+        "Desktop": 197
       },
       "countries": {
-        "US": 39,
-        "FR": 39,
+        "US": 43,
+        "FR": 41,
         "CN": 19,
         "BE": 16,
-        "IN": 12,
-        "JP": 7,
-        "GB": 4,
+        "IN": 13,
+        "JP": 8,
+        "GB": 5,
+        "DE": 5,
         "CH": 4,
         "ES": 4,
-        "DE": 4,
+        "PL": 4,
         "CA": 4,
-        "PL": 3,
-        "NL": 2,
+        "NL": 3,
         "RU": 2,
         "AU": 2,
+        "IT": 2,
         "TN": 2,
         "MG": 1,
         "MY": 1,
@@ -1522,7 +1474,6 @@
         "UA": 1,
         "VN": 1,
         "DK": 1,
-        "IT": 1,
         "UZ": 1
       },
       "monthly": [
@@ -1560,7 +1511,7 @@
         },
         {
           "month": "2026-12",
-          "units": 3
+          "units": 16
         }
       ],
       "updates": {
@@ -1595,32 +1546,14 @@
       "id": "6827770032",
       "name": "Kidoo : Agenda familial",
       "bundleId": "com.achraftrabelsi.kidoo",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/14/ed/5814ed0f-7108-323c-ef2d-d7936114174d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "meta": {
-        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/14/ed/5814ed0f-7108-323c-ef2d-d7936114174d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-        "releaseDate": "2026-11-09",
-        "version": "1.3.0",
-        "versionDate": "2026-11-23",
-        "genre": "Lifestyle",
-        "languages": [
-          "EN",
-          "FR"
-        ],
-        "minimumOsVersion": "17.0",
-        "sizeBytes": 24408064,
-        "rating": 0,
-        "ratingCount": 0
-      },
+      "iconUrl": null,
+      "meta": null,
       "downloads": {
         "total": 13,
         "priorToSeries": 0,
         "last7Days": 3,
         "last30Days": 13,
         "daily": [
-          {
-            "date": "2026-09-09",
-            "units": 0
-          },
           {
             "date": "2026-09-10",
             "units": 0
@@ -1976,6 +1909,10 @@
           {
             "date": "2026-12-07",
             "units": 0
+          },
+          {
+            "date": "2026-12-08",
+            "units": 0
           }
         ]
       },
@@ -2023,32 +1960,14 @@
       "id": "6816525366",
       "name": "Clipdori: Links & Snippets",
       "bundleId": "com.achraftrabelsi.clipdori",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/39/13/c03913c3-55fb-5e26-e9b1-92e84eef39c3/AppIcon-0-0-85-220-0-5-0-2x.png/100x100bb.png",
-      "meta": {
-        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/39/13/c03913c3-55fb-5e26-e9b1-92e84eef39c3/AppIcon-0-0-85-220-0-5-0-2x.png/100x100bb.png",
-        "releaseDate": "2026-09-30",
-        "version": "1.0.0",
-        "versionDate": "2026-09-30",
-        "genre": "Productivity",
-        "languages": [
-          "EN",
-          "FR"
-        ],
-        "minimumOsVersion": "14.0",
-        "sizeBytes": 3557406,
-        "rating": 0,
-        "ratingCount": 0
-      },
+      "iconUrl": null,
+      "meta": null,
       "downloads": {
         "total": 4,
         "priorToSeries": 0,
         "last7Days": 0,
         "last30Days": 1,
         "daily": [
-          {
-            "date": "2026-09-09",
-            "units": 0
-          },
           {
             "date": "2026-09-10",
             "units": 0
@@ -2403,6 +2322,10 @@
           },
           {
             "date": "2026-12-07",
+            "units": 0
+          },
+          {
+            "date": "2026-12-08",
             "units": 0
           }
         ]
