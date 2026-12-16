@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src https://api.github.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Budget</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+
+<section id="gate" class="gate" aria-labelledby="gate-title">
+  <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10.5" width="14" height="9.5" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg></span>
+  <h1 id="gate-title">Budget</h1>
+  <p class="lede">Vos charges et vos dépenses, chiffrées avec un code que vous seul connaissez.</p>
+  <p id="gate-status" class="status" role="status">Connexion au coffre…</p>
+
+  <form id="form-unlock" hidden autocomplete="off">
+    <div class="field">
+      <label for="pass">Code d'accès</label>
+      <input id="pass" type="password" autocomplete="current-password" required>
+    </div>
+    <p id="unlock-err" class="err" role="alert"></p>
+    <button id="btn-unlock" class="btn primary" type="submit">Déverrouiller</button>
+  </form>
+
+  <form id="form-setup" hidden autocomplete="off">
+    <p class="hint">Aucun coffre ici pour l'instant. Choisissez le code qui chiffrera vos données.</p>
+    <div class="field">
+      <label for="new-pass">Nouveau code d'accès</label>
+      <input id="new-pass" type="password" autocomplete="new-password" minlength="8" required>
+      <span class="hint">8 caractères minimum. Une phrase de quelques mots résiste mieux qu'un mot court.</span>
+    </div>
+    <div class="field">
+      <label for="new-pass2">Confirmer le code</label>
+      <input id="new-pass2" type="password" autocomplete="new-password" required>
+    </div>
+    <p id="setup-err" class="err" role="alert"></p>
+    <button id="btn-setup" class="btn primary" type="submit">Créer le coffre</button>
+    <button id="btn-online" class="linkbtn" type="button" hidden>Récupérer mon coffre synchronisé</button>
+    <button id="btn-restore" class="linkbtn" type="button">Restaurer une sauvegarde existante</button>
+  </form>
+
+  <p class="fine">Le code ne quitte pas cet appareil et n'est enregistré nulle part. En cas d'oubli, personne ne peut le réinitialiser et les données sont perdues.</p>
+</section>
+
+<section id="app" class="app" hidden>
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 17l5-5 4 3 7-8"/></svg></span>
+      <h1>Budget</h1>
+    </div>
+    <button id="btn-lock" class="btn" type="button"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.8"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Verrouiller</button>
+  </header>
+
+  <nav id="nav" class="nav" aria-label="Sections">
+    <a href="#mois" data-view="mois"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="3.5" width="13" height="12" rx="2.5"/><path d="M2.5 7.5h13M6 2v3M12 2v3"/></svg>Mois</a>
+    <a href="#fixes" data-view="fixes"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7a6 6 0 0 1 10.5-3L15 5.5M15 2.5v3h-3M15 11a6 6 0 0 1-10.5 3L3 12.5M3 15.5v-3h3"/></svg>Fixes</a>
+    <a href="#variables" data-view="variables"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 2.5h10v13l-2.5-1.5L9 15.5 6.5 14 4 15.5zM6.5 6.5h5M6.5 9.5h5"/></svg>Variables</a>
+    <a href="#tendances" data-view="tendances"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 15.5h13M5 12.5V9M9 12.5V4.5M13 12.5V7"/></svg>Tendances</a>
+  </nav>
+
+  <div class="filters">
+    <div class="monthsw">
+      <button id="m-prev" class="round" type="button" aria-label="Mois précédent"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button>
+      <b id="m-label" aria-live="polite"></b>
+      <button id="m-next" class="round" type="button" aria-label="Mois suivant"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button>
+      <button id="m-today" class="btn" type="button" hidden>Mois en cours</button>
+    </div>
+    <button id="btn-spend" class="btn primary" type="button"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>Dépense</button>
+  </div>
+  <p id="list-note" class="note" role="status" hidden></p>
+
+  <section id="v-mois" class="view">
+    <div class="hero">
+      <p id="h-label" class="hero-k">Budget du mois</p>
+      <p id="h-total" class="hero-v">–</p>
+      <p id="h-delta" class="hero-d"></p>
+      <div id="h-split" class="splitbar" role="img"><i id="h-seg-f" class="f"></i><i id="h-seg-v" class="v"></i></div>
+      <div class="hero-split">
+        <div><span><i class="sw f"></i>Charges fixes</span><b id="h-fix">–</b></div>
+        <div><span><i class="sw v"></i>Charges variables</span><b id="h-var">–</b></div>
+      </div>
+    </div>
+    <div class="tiles three">
+      <div class="tile"><span>Reste à venir</span><b id="t1">–</b><small id="t1s"></small></div>
+      <div class="tile"><span>Montants estimés</span><b id="t2">–</b><small id="t2s"></small></div>
+      <div class="tile"><span>Fixes sur un an</span><b id="t4">–</b><small id="t4s"></small></div>
+    </div>
+    <div id="duo" class="duo">
+      <div class="card">
+        <div class="card-h"><h2>Répartition par catégorie</h2><div class="legend"><span><i class="k-box"></i>Fixes</span><span><i class="k-box s2"></i>Variables</span></div></div>
+        <div id="cat-bars" class="hbars"></div>
+      </div>
+      <div id="next-card" class="card">
+        <h2>Prochaines échéances</h2>
+        <ul id="next-list" class="rows"></ul>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>Cumul au fil du mois</h2><div id="cum-legend" class="legend"></div></div>
+      <div id="cum-chart" class="chart"></div>
+      <details class="tv"><summary>Voir les données du graphique</summary><div id="cum-table" class="tbl-wrap"></div></details>
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>Répartition par banque</h2><div class="legend"><span><i class="k-box"></i>Fixes</span><span><i class="k-box s2"></i>Variables</span></div></div>
+      <div id="bank-bars" class="hbars"></div>
+    </div>
+  </section>
+
+  <section id="v-fixes" class="view" hidden>
+    <div class="card">
+      <div class="card-h">
+        <div><h2><i class="sw f"></i>Charges fixes</h2><p id="ch-sub" class="sub"></p></div>
+        <div class="tools">
+          <div class="seg" role="group" aria-label="Trier par">
+            <button type="button" data-sort="day" aria-pressed="true">Jour</button>
+            <button type="button" data-sort="amount" aria-pressed="false">Montant</button>
+            <button type="button" data-sort="name" aria-pressed="false">Nom</button>
+            <button type="button" data-sort="bank" aria-pressed="false">Banque</button>
+          </div>
+          <button id="btn-add" class="btn" type="button"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>Charge fixe</button>
+        </div>
+      </div>
+      <p class="sub">Le même montant tous les mois, compté automatiquement.</p>
+      <ul id="ch-rows" class="rows"><li class="empty">Chargement des charges fixes…</li></ul>
+    </div>
+  </section>
+
+  <section id="v-variables" class="view" hidden>
+    <div class="card">
+      <div class="card-h">
+        <div><h2><i class="sw v"></i>Charges variables récurrentes</h2><p id="vr-sub" class="sub"></p></div>
+        <button id="btn-add-var" class="btn" type="button"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>Charge variable</button>
+      </div>
+      <p class="sub">Elles reviennent chaque mois mais leur montant change. Tant que le montant du mois n'est pas saisi, une estimation est comptée.</p>
+      <ul id="vr-rows" class="rows"><li class="empty">Chargement des charges variables…</li></ul>
+    </div>
+    <div class="card">
+      <div class="card-h">
+        <div><h2 id="sp-title"><i class="sw v"></i>Dépenses ponctuelles</h2><p id="sp-sub" class="sub"></p></div>
+      </div>
+      <ul id="sp-rows" class="rows"><li class="empty">Chargement des dépenses…</li></ul>
+    </div>
+  </section>
+
+  <section id="v-tendances" class="view" hidden>
+    <div class="tiles">
+      <div class="tile"><span>Moyenne mensuelle</span><b id="a1">–</b><small id="a1s"></small></div>
+      <div class="tile"><span><i class="sw f"></i>Fixes en moyenne</span><b id="a2">–</b><small id="a2s"></small></div>
+      <div class="tile"><span><i class="sw v"></i>Variables en moyenne</span><b id="a3">–</b><small id="a3s"></small></div>
+      <div class="tile"><span id="a4l">Total de l'année</span><b id="a4">–</b><small id="a4s"></small></div>
+    </div>
+    <div class="card">
+      <div class="card-h">
+        <h2>Douze mois autour de <span id="yr-anchor"></span></h2>
+        <div class="legend"><span><i class="k-box"></i>Charges fixes</span><span><i class="k-box s2"></i>Charges variables</span><span><i class="k-box proj"></i>Prévision</span><span><i class="k-ref"></i>Moyenne</span></div>
+      </div>
+      <div id="yr-chart" class="chart"></div>
+      <p class="sub">Touchez une colonne pour ouvrir ce mois.</p>
+      <details class="tv"><summary>Voir les données du graphique</summary><div id="yr-table" class="tbl-wrap"></div></details>
+    </div>
+    <div class="card">
+      <div class="card-h"><h2>Catégories</h2><span class="sub">Moyenne calculée sur les mois suivis</span></div>
+      <div id="cat-table" class="tbl-wrap" style="margin-top:0"></div>
+    </div>
+  </section>
+
+  <section class="card vault" aria-label="Coffre">
+    <div class="vault-t"><p id="vault-text">Chaque ligne est chiffrée sur cet appareil (AES-256) avant d'être enregistrée. Verrouillage automatique après 5 minutes sans activité.</p><p id="sync-status" role="status" hidden></p></div>
+    <div class="tools">
+      <button id="btn-sync" class="btn" type="button" hidden>Synchronisation</button>
+      <button id="btn-backup" class="btn" type="button">Sauvegarde</button>
+      <button id="btn-code" class="btn" type="button">Changer le code</button>
+    </div>
+  </section>
+</section>
+
+<dialog id="dlg-item" aria-labelledby="dlg-item-title">
+  <form id="form-item" autocomplete="off">
+    <h2 id="dlg-item-title">Nouveau prélèvement</h2>
+    <div class="field"><label for="f-name">Libellé</label><input id="f-name" type="text" maxlength="80" required></div>
+    <div class="field"><label for="f-kind">Type de charge</label><select id="f-kind"><option value="f">Fixe : le même montant chaque mois</option><option value="v">Variable : le montant change chaque mois</option></select></div>
+    <div class="two">
+      <div class="field"><label for="f-cat">Catégorie</label><select id="f-cat"></select></div>
+      <div class="field"><label for="f-bank">Banque débitée</label><select id="f-bank"></select></div>
+    </div>
+    <div class="two">
+      <div class="field"><label for="f-amount" id="f-amount-l">Montant en euros</label><input id="f-amount" type="text" inputmode="decimal" placeholder="236,76" required></div>
+      <div class="field"><label for="f-day">Jour du mois</label><input id="f-day" type="number" inputmode="numeric" min="1" max="31" step="1" placeholder="1 à 31" required></div>
+    </div>
+    <div id="f-scope-wrap" class="field" hidden>
+      <label for="f-scope">Si le montant change, il s'applique</label>
+      <select id="f-scope"><option value="from">à partir du mois en cours, l'historique reste tel quel</option><option value="all">à tous les mois, pour corriger une erreur</option></select>
+    </div>
+    <div class="two">
+      <div class="field"><label for="f-since">Premier mois</label><input id="f-since" type="month" placeholder="AAAA-MM" required></div>
+      <div class="field"><label for="f-end">Dernier mois</label><input id="f-end" type="month" placeholder="AAAA-MM"></div>
+    </div>
+    <span class="hint">Laissez « Dernier mois » vide tant que le prélèvement continue. Un 31 tombe le dernier jour des mois plus courts.</span>
+    <p id="f-err" class="err" role="alert"></p>
+    <div class="dlg-actions">
+      <button id="f-del" class="btn danger left" type="button" hidden>Supprimer</button>
+      <button class="btn" type="button" data-close>Annuler</button>
+      <button id="f-save" class="btn primary" type="submit">Enregistrer</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-spend" aria-labelledby="dlg-spend-title">
+  <form id="form-spend" autocomplete="off">
+    <h2 id="dlg-spend-title">Nouvelle dépense</h2>
+    <div class="field"><label for="s-name">Libellé</label><input id="s-name" type="text" maxlength="80" placeholder="Courses, essence, restaurant" required></div>
+    <div class="two">
+      <div class="field"><label for="s-amount">Montant en euros</label><input id="s-amount" type="text" inputmode="decimal" placeholder="42,50" required></div>
+      <div class="field"><label for="s-date">Date</label><input id="s-date" type="date" placeholder="AAAA-MM-JJ" required></div>
+    </div>
+    <div class="two">
+      <div class="field"><label for="s-cat">Catégorie</label><select id="s-cat"></select></div>
+      <div class="field"><label for="s-bank">Banque débitée</label><select id="s-bank"></select></div>
+    </div>
+    <p id="s-err" class="err" role="alert"></p>
+    <div class="dlg-actions">
+      <button id="s-del" class="btn danger left" type="button" hidden>Supprimer</button>
+      <button class="btn" type="button" data-close>Annuler</button>
+      <button id="s-save" class="btn primary" type="submit">Enregistrer</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-real" aria-labelledby="dlg-real-title">
+  <form id="form-real" autocomplete="off">
+    <h2 id="dlg-real-title">Montant du mois</h2>
+    <p id="real-text" class="hint"></p>
+    <div class="field"><label for="real-amount">Montant réel en euros</label><input id="real-amount" type="text" inputmode="decimal" placeholder="97,40" required></div>
+    <p id="real-err" class="err" role="alert"></p>
+    <div class="dlg-actions">
+      <button id="real-clear" class="btn danger left" type="button" hidden>Revenir à l'estimation</button>
+      <button class="btn" type="button" data-close>Annuler</button>
+      <button id="real-save" class="btn primary" type="submit">Enregistrer</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-del" aria-labelledby="dlg-del-title">
+  <form id="form-del">
+    <h2 id="dlg-del-title">Supprimer cette ligne ?</h2>
+    <p id="del-text"></p>
+    <p id="del-err" class="err" role="alert"></p>
+    <div class="dlg-actions">
+      <button class="btn" type="button" data-close>Annuler</button>
+      <button id="del-ok" class="btn danger" type="submit">Supprimer définitivement</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-code" aria-labelledby="dlg-code-title">
+  <form id="form-code" autocomplete="off">
+    <h2 id="dlg-code-title">Changer le code d'accès</h2>
+    <div class="field"><label for="c-cur">Code actuel</label><input id="c-cur" type="password" autocomplete="current-password" required></div>
+    <div class="field"><label for="c-new">Nouveau code</label><input id="c-new" type="password" autocomplete="new-password" minlength="8" required></div>
+    <div class="field"><label for="c-new2">Confirmer le nouveau code</label><input id="c-new2" type="password" autocomplete="new-password" required></div>
+    <p id="c-err" class="err" role="alert"></p>
+    <div class="dlg-actions">
+      <button class="btn" type="button" data-close>Annuler</button>
+      <button id="c-save" class="btn primary" type="submit">Changer le code</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-backup" aria-labelledby="dlg-backup-title">
+  <form id="form-backup">
+    <h2 id="dlg-backup-title">Sauvegarde du coffre</h2>
+    <p class="hint">Ce texte contient tout le coffre sous forme chiffrée. Il ne s'ouvre qu'avec votre code. Gardez-le dans un fichier pour restaurer vos données ailleurs.</p>
+    <div class="field"><label for="b-text">Contenu de la sauvegarde</label><textarea id="b-text" readonly></textarea></div>
+    <p id="b-err" class="err" role="status"></p>
+    <div class="dlg-actions">
+      <button class="btn" type="button" data-close>Fermer</button>
+      <button id="b-dl" class="btn" type="button" hidden>Télécharger le fichier</button>
+      <button id="b-copy" class="btn primary" type="button">Copier</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-restore" aria-labelledby="dlg-restore-title">
+  <form id="form-restore">
+    <h2 id="dlg-restore-title">Restaurer une sauvegarde</h2>
+    <p class="hint">Choisissez le fichier exporté depuis un autre coffre, ou collez son contenu. Vous déverrouillerez ensuite avec le code de ce coffre.</p>
+    <div class="field"><label for="r-file">Fichier de sauvegarde</label><input id="r-file" type="file" accept=".json,application/json,text/plain" style="padding:10px 14px;height:auto"></div>
+    <div class="field"><label for="r-text">Ou collez le contenu</label><textarea id="r-text"></textarea></div>
+    <p id="r-err" class="err" role="alert"></p>
+    <div class="dlg-actions">
+      <button class="btn" type="button" data-close>Annuler</button>
+      <button id="r-ok" class="btn primary" type="submit">Restaurer</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-sync" aria-labelledby="dlg-sync-title">
+  <form id="form-sync" autocomplete="off" novalidate>
+    <h2 id="dlg-sync-title">Synchronisation entre appareils</h2>
+    <p id="y-intro" class="hint"></p>
+    <div id="y-fields">
+      <div class="field"><label for="y-repo">Dépôt GitHub privé</label><input id="y-repo" type="text" placeholder="utilisateur/budget-coffre" autocapitalize="off" autocorrect="off" spellcheck="false"></div>
+      <div class="field"><label for="y-token">Jeton d'accès à ce dépôt</label><input id="y-token" type="password" autocomplete="off"><span class="hint">Jeton « fine-grained » limité à ce seul dépôt, avec le droit Contents en lecture et écriture. Il est gardé chiffré dans ce navigateur.</span></div>
+    </div>
+    <p id="y-err" class="err" role="alert"></p>
+    <div class="dlg-actions">
+      <button id="y-off" class="btn danger left" type="button" hidden>Déconnecter cet appareil</button>
+      <button class="btn" type="button" data-close>Fermer</button>
+      <button id="y-ok" class="btn primary" type="submit">Connecter</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="tip" class="tip" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
