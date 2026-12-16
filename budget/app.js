@@ -161,6 +161,11 @@ async function sameKey(m, key) {
   if (!m || typeof m.kc !== "string" || typeof m.kcIv !== "string") return false;
   try { await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(m.kcIv), additionalData: enc.encode("key-check") }, key, unb64(m.kc)); return true; } catch (e) { return false; }
 }
+/* same vault: the key check opens with our key, or, for a copy written before key checks existed, the wrapped key is identical */
+async function sameVault(remoteMeta, localMeta, key) {
+  if (await sameKey(remoteMeta, key)) return true;
+  return !!remoteMeta && !!localMeta && typeof remoteMeta.kc !== "string" && remoteMeta.wrapped === localMeta.wrapped && remoteMeta.salt === localMeta.salt;
+}
 function cleanMeta(m) {
   const o = { v: 1, kdf: "PBKDF2-SHA256", iter: m.iter, salt: m.salt, wrapIv: m.wrapIv, wrapped: m.wrapped };
   if (typeof m.kc === "string" && typeof m.kcIv === "string") { o.kc = m.kc; o.kcIv = m.kcIv; }
@@ -315,9 +320,9 @@ async function syncNow() {
     for (let attempt = 0; ; attempt++) {
       const remote = await pullRemote(sync.repo, sync.token);
       if (dek !== key) throw { sync: "locked" };
-      if (remote.vault && !(await sameKey(remote.vault.meta, key))) throw { sync: "other" };
       let local = store.snapshot();
       if (!local.meta) throw { sync: "locked" };
+      if (remote.vault && !(await sameVault(remote.vault.meta, local.meta, key))) throw { sync: "other" };
       if (typeof local.meta.kc !== "string") { await store.setMeta(Object.assign({}, local.meta, await keyCheck(key))); local = store.snapshot(); }
       const merged = remote.vault ? mergeVault(local, remote.vault) : local;
       if (vaultSig(merged) !== vaultSig(local)) store.apply(merged);
@@ -1163,7 +1168,7 @@ $("form-sync").addEventListener("submit", async (ev) => {
       $("dlg-sync").close(); showGate("unlock", "Coffre récupéré. Saisissez son code."); $("pass").focus();
     } else {
       if (!dek) { busy(btn, false); return; }
-      if (remote.vault && !(await sameKey(remote.vault.meta, dek))) throw { sync: "other" };
+      if (remote.vault && !(await sameVault(remote.vault.meta, meta, dek))) throw { sync: "other" };
       sync.repo = repo; sync.token = token;
       await saveSyncCfg();
       $("dlg-sync").close(); toast("Synchronisation activée."); syncNow();
