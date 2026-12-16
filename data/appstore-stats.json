@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-16T06:50:34.035Z",
+  "lastUpdated": "2026-12-16T21:58:14.151Z",
   "totals": {
-    "downloads": 940
+    "downloads": 947
   },
   "apps": [
     {
@@ -27,10 +27,10 @@
         "ratingCount": 2
       },
       "downloads": {
-        "total": 417,
+        "total": 420,
         "priorToSeries": 86,
-        "last7Days": 13,
-        "last30Days": 70,
+        "last7Days": 16,
+        "last30Days": 73,
         "daily": [
           {
             "date": "2026-09-17",
@@ -390,22 +390,22 @@
           },
           {
             "date": "2026-12-15",
-            "units": 0
+            "units": 3
           }
         ]
       },
       "redownloads": {
-        "total": 104
+        "total": 106
       },
       "devices": {
-        "iPhone": 383,
+        "iPhone": 386,
         "iPad": 20,
         "Desktop": 14
       },
       "countries": {
-        "US": 162,
+        "US": 164,
         "GB": 81,
-        "FR": 52,
+        "FR": 53,
         "CA": 30,
         "AU": 20,
         "SA": 8,
@@ -480,7 +480,7 @@
         },
         {
           "month": "2026-12",
-          "units": 36
+          "units": 39
         }
       ],
       "updates": {
@@ -556,10 +556,10 @@
         "ratingCount": 1
       },
       "downloads": {
-        "total": 288,
+        "total": 292,
         "priorToSeries": 0,
-        "last7Days": 30,
-        "last30Days": 92,
+        "last7Days": 34,
+        "last30Days": 96,
         "daily": [
           {
             "date": "2026-09-17",
@@ -919,7 +919,7 @@
           },
           {
             "date": "2026-12-15",
-            "units": 0
+            "units": 4
           }
         ]
       },
@@ -927,12 +927,12 @@
         "total": 29
       },
       "devices": {
-        "iPhone": 265,
+        "iPhone": 269,
         "iPad": 20,
         "Desktop": 3
       },
       "countries": {
-        "FR": 94,
+        "FR": 97,
         "US": 38,
         "SN": 28,
         "CI": 12,
@@ -978,6 +978,7 @@
         "XK": 1,
         "KG": 1,
         "DK": 1,
+        "AU": 1,
         "ES": 1,
         "CO": 1,
         "MK": 1
@@ -1013,7 +1014,7 @@
         },
         {
           "month": "2026-12",
-          "units": 50
+          "units": 54
         }
       ],
       "updates": {
