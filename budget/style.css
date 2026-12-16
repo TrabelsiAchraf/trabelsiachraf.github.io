@@ -6,7 +6,7 @@
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--font);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
-.wrap{max-width:880px;margin:0 auto;padding:24px 16px 96px}
+.wrap{max-width:880px;margin:0 auto;padding:calc(24px + env(safe-area-inset-top,0px)) 16px calc(96px + env(safe-area-inset-bottom,0px))}
 button,input,select,textarea{font:inherit;color:inherit}
 h1,h2,p,ul{margin:0}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -60,7 +60,7 @@ h1,h2,p,ul{margin:0}
 .card-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
 .sub{font-size:13px;color:var(--ink2)}
 @media (max-width:719px){
-  .nav{position:fixed;left:0;right:0;bottom:0;z-index:5;border-radius:0;border-width:1px 0 0;padding:6px 8px 10px;justify-content:space-around;align-self:auto}
+  .nav{position:fixed;left:0;right:0;bottom:0;z-index:5;border-radius:0;border-width:1px 0 0;padding:6px 8px calc(10px + env(safe-area-inset-bottom,0px));justify-content:space-around;align-self:auto}
   .nav a{flex-direction:column;gap:3px;padding:6px 4px;font-size:11px;border-radius:12px;flex:1;min-width:0}
   .nav a[aria-current="page"]{background:none;color:var(--accent)}
   .monthsw b{min-width:128px}
@@ -194,5 +194,5 @@ dialog h2{font:700 20px/1.2 var(--font);letter-spacing:-.02em}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .dlg-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;align-items:center}
 .dlg-actions .left{margin-right:auto}
-.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:30;max-width:calc(100vw - 32px);padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--card);font-size:14px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:30;max-width:calc(100vw - 32px);padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--card);font-size:14px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}

@@ -3,7 +3,8 @@
 A private monthly budget app served at `/budget/`: fixed charges, variable charges, one-off
 expenses, per-category and per-bank breakdowns, and a 12-month trend.
 
-Plain HTML, CSS and vanilla JS, no build step and no dependencies.
+Plain HTML, CSS and vanilla JS, no build step and no dependencies. Installable as a web app
+(manifest and icons), and usable offline: `sw.js` caches the app's own files, network first.
 
 ## Where the data lives
 

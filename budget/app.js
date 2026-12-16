@@ -1191,6 +1191,8 @@ $("form-sync").addEventListener("submit", async (ev) => {
     catch (e) { clearTimeout(slowTimer); showGate("error", "Ce navigateur bloque le stockage local. Quittez la navigation privée ou autorisez le stockage pour ce site."); return; }
     store = localStore();
     $("btn-online").hidden = false;
+    /* hosted site: keep the app's own files available offline */
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(() => {});
   }
   store.watchMeta(onMeta, onMetaError);
 })();
