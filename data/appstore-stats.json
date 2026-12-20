@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-19T17:58:01.410Z",
+  "lastUpdated": "2026-12-20T18:03:20.269Z",
   "totals": {
-    "downloads": 969
+    "downloads": 980
   },
   "apps": [
     {
@@ -27,15 +27,11 @@
         "ratingCount": 2
       },
       "downloads": {
-        "total": 426,
+        "total": 430,
         "priorToSeries": 86,
-        "last7Days": 16,
-        "last30Days": 72,
+        "last7Days": 17,
+        "last30Days": 75,
         "daily": [
-          {
-            "date": "2026-09-20",
-            "units": 1
-          },
           {
             "date": "2026-09-21",
             "units": 1
@@ -391,21 +387,25 @@
           {
             "date": "2026-12-18",
             "units": 1
+          },
+          {
+            "date": "2026-12-19",
+            "units": 4
           }
         ]
       },
       "redownloads": {
-        "total": 107
+        "total": 108
       },
       "devices": {
-        "iPhone": 392,
+        "iPhone": 396,
         "iPad": 20,
         "Desktop": 14
       },
       "countries": {
-        "US": 168,
+        "US": 171,
         "GB": 81,
-        "FR": 55,
+        "FR": 56,
         "CA": 30,
         "AU": 20,
         "SA": 8,
@@ -480,7 +480,7 @@
         },
         {
           "month": "2026-12",
-          "units": 45
+          "units": 49
         }
       ],
       "updates": {
@@ -538,12 +538,12 @@
       "id": "6768824373",
       "name": "Munajat — Dhikr & Dua",
       "bundleId": "com.tadevv.munajat",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/04/11/5404111b-5315-bb1e-9287-633c0461e970/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/a2/57/b2a257ff-6b26-80bc-db57-5b05f042c34a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "meta": {
-        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/04/11/5404111b-5315-bb1e-9287-633c0461e970/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/a2/57/b2a257ff-6b26-80bc-db57-5b05f042c34a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
         "releaseDate": "2026-05-26",
-        "version": "1.5.0",
-        "versionDate": "2026-11-18",
+        "version": "1.6.0",
+        "versionDate": "2026-12-20",
         "genre": "Lifestyle",
         "languages": [
           "AR",
@@ -551,20 +551,16 @@
           "FR"
         ],
         "minimumOsVersion": "17.0",
-        "sizeBytes": 11192320,
+        "sizeBytes": 11335680,
         "rating": 5,
         "ratingCount": 1
       },
       "downloads": {
-        "total": 298,
+        "total": 301,
         "priorToSeries": 0,
-        "last7Days": 23,
-        "last30Days": 97,
+        "last7Days": 21,
+        "last30Days": 96,
         "daily": [
-          {
-            "date": "2026-09-20",
-            "units": 3
-          },
           {
             "date": "2026-09-21",
             "units": 2
@@ -920,22 +916,26 @@
           {
             "date": "2026-12-18",
             "units": 2
+          },
+          {
+            "date": "2026-12-19",
+            "units": 3
           }
         ]
       },
       "redownloads": {
-        "total": 31
+        "total": 32
       },
       "devices": {
-        "iPhone": 275,
-        "iPad": 20,
+        "iPhone": 277,
+        "iPad": 21,
         "Desktop": 3
       },
       "countries": {
         "FR": 101,
         "US": 38,
         "SN": 28,
-        "SA": 13,
+        "SA": 14,
         "CI": 12,
         "AE": 8,
         "MA": 7,
@@ -946,16 +946,16 @@
         "IQ": 4,
         "QA": 4,
         "TN": 4,
+        "DZ": 4,
+        "ID": 3,
         "EG": 3,
         "JO": 3,
         "MR": 3,
         "NE": 3,
         "ML": 3,
-        "DZ": 3,
         "BJ": 3,
         "CD": 2,
         "OM": 2,
-        "ID": 2,
         "CM": 2,
         "GM": 2,
         "TD": 2,
@@ -1014,11 +1014,11 @@
         },
         {
           "month": "2026-12",
-          "units": 60
+          "units": 63
         }
       ],
       "updates": {
-        "total": 295
+        "total": 296
       },
       "activeDevices": null,
       "usage": {
@@ -1117,15 +1117,11 @@
         "ratingCount": 0
       },
       "downloads": {
-        "total": 228,
+        "total": 232,
         "priorToSeries": 0,
-        "last7Days": 16,
-        "last30Days": 67,
+        "last7Days": 17,
+        "last30Days": 69,
         "daily": [
-          {
-            "date": "2026-09-20",
-            "units": 2
-          },
           {
             "date": "2026-09-21",
             "units": 4
@@ -1481,6 +1477,10 @@
           {
             "date": "2026-12-18",
             "units": 5
+          },
+          {
+            "date": "2026-12-19",
+            "units": 4
           }
         ]
       },
@@ -1488,12 +1488,12 @@
         "total": 0
       },
       "devices": {
-        "Desktop": 228
+        "Desktop": 232
       },
       "countries": {
-        "US": 54,
+        "US": 55,
         "FR": 45,
-        "CN": 22,
+        "CN": 25,
         "BE": 16,
         "IN": 14,
         "JP": 9,
@@ -1566,7 +1566,7 @@
         },
         {
           "month": "2026-12",
-          "units": 47
+          "units": 51
         }
       ],
       "updates": {
@@ -1622,12 +1622,8 @@
         "total": 13,
         "priorToSeries": 0,
         "last7Days": 0,
-        "last30Days": 6,
+        "last30Days": 5,
         "daily": [
-          {
-            "date": "2026-09-20",
-            "units": 0
-          },
           {
             "date": "2026-09-21",
             "units": 0
@@ -1983,6 +1979,10 @@
           {
             "date": "2026-12-18",
             "units": 0
+          },
+          {
+            "date": "2026-12-19",
+            "units": 0
           }
         ]
       },
@@ -2052,10 +2052,6 @@
         "last7Days": 0,
         "last30Days": 0,
         "daily": [
-          {
-            "date": "2026-09-20",
-            "units": 0
-          },
           {
             "date": "2026-09-21",
             "units": 0
@@ -2410,6 +2406,10 @@
           },
           {
             "date": "2026-12-18",
+            "units": 0
+          },
+          {
+            "date": "2026-12-19",
             "units": 0
           }
         ]
