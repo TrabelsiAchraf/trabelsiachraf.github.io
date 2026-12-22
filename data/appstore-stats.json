@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-21T21:53:33.425Z",
+  "lastUpdated": "2026-12-22T20:05:03.719Z",
   "totals": {
-    "downloads": 991
+    "downloads": 1000
   },
   "apps": [
     {
@@ -27,15 +27,11 @@
         "ratingCount": 2
       },
       "downloads": {
-        "total": 433,
+        "total": 435,
         "priorToSeries": 86,
-        "last7Days": 19,
+        "last7Days": 18,
         "last30Days": 73,
         "daily": [
-          {
-            "date": "2026-09-22",
-            "units": 1
-          },
           {
             "date": "2026-09-23",
             "units": 2
@@ -391,6 +387,10 @@
           {
             "date": "2026-12-20",
             "units": 3
+          },
+          {
+            "date": "2026-12-21",
+            "units": 2
           }
         ]
       },
@@ -398,15 +398,15 @@
         "total": 110
       },
       "devices": {
-        "iPhone": 399,
+        "iPhone": 401,
         "iPad": 20,
         "Desktop": 14
       },
       "countries": {
-        "US": 172,
+        "US": 173,
         "GB": 82,
         "FR": 56,
-        "CA": 30,
+        "CA": 31,
         "AU": 20,
         "SA": 8,
         "CH": 7,
@@ -480,7 +480,7 @@
         },
         {
           "month": "2026-12",
-          "units": 52
+          "units": 54
         }
       ],
       "updates": {
@@ -538,12 +538,12 @@
       "id": "6768824373",
       "name": "Munajat — Dhikr & Dua",
       "bundleId": "com.tadevv.munajat",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/a2/57/b2a257ff-6b26-80bc-db57-5b05f042c34a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/9d/03/839d0346-6cca-3280-15d6-c7fa1f93808a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "meta": {
-        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/a2/57/b2a257ff-6b26-80bc-db57-5b05f042c34a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/9d/03/839d0346-6cca-3280-15d6-c7fa1f93808a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
         "releaseDate": "2026-05-26",
-        "version": "1.6.0",
-        "versionDate": "2026-12-20",
+        "version": "1.7.0",
+        "versionDate": "2026-12-22",
         "genre": "Lifestyle",
         "languages": [
           "AR",
@@ -551,20 +551,16 @@
           "FR"
         ],
         "minimumOsVersion": "17.0",
-        "sizeBytes": 11335680,
+        "sizeBytes": 14693376,
         "rating": 5,
         "ratingCount": 1
       },
       "downloads": {
-        "total": 307,
+        "total": 311,
         "priorToSeries": 0,
-        "last7Days": 22,
-        "last30Days": 97,
+        "last7Days": 23,
+        "last30Days": 101,
         "daily": [
-          {
-            "date": "2026-09-22",
-            "units": 1
-          },
           {
             "date": "2026-09-23",
             "units": 5
@@ -920,19 +916,23 @@
           {
             "date": "2026-12-20",
             "units": 6
+          },
+          {
+            "date": "2026-12-21",
+            "units": 4
           }
         ]
       },
       "redownloads": {
-        "total": 32
+        "total": 33
       },
       "devices": {
-        "iPhone": 283,
+        "iPhone": 287,
         "iPad": 21,
         "Desktop": 3
       },
       "countries": {
-        "FR": 103,
+        "FR": 107,
         "US": 39,
         "SN": 29,
         "SA": 14,
@@ -1014,11 +1014,11 @@
         },
         {
           "month": "2026-12",
-          "units": 69
+          "units": 73
         }
       ],
       "updates": {
-        "total": 323
+        "total": 433
       },
       "activeDevices": null,
       "usage": {
@@ -1071,7 +1071,7 @@
             "date": "2026-12-19",
             "sessions": 6,
             "deviceCountSum": 5,
-            "processingDate": "2026-12-21",
+            "processingDate": "2026-12-22",
             "provisional": true
           }
         ],
@@ -1124,15 +1124,11 @@
         "ratingCount": 0
       },
       "downloads": {
-        "total": 234,
+        "total": 237,
         "priorToSeries": 0,
-        "last7Days": 16,
-        "last30Days": 71,
+        "last7Days": 19,
+        "last30Days": 72,
         "daily": [
-          {
-            "date": "2026-09-22",
-            "units": 2
-          },
           {
             "date": "2026-09-23",
             "units": 4
@@ -1488,6 +1484,10 @@
           {
             "date": "2026-12-20",
             "units": 2
+          },
+          {
+            "date": "2026-12-21",
+            "units": 3
           }
         ]
       },
@@ -1495,17 +1495,17 @@
         "total": 0
       },
       "devices": {
-        "Desktop": 234
+        "Desktop": 237
       },
       "countries": {
         "US": 56,
         "FR": 45,
-        "CN": 25,
+        "CN": 26,
         "BE": 16,
         "IN": 14,
         "JP": 9,
+        "ES": 7,
         "DE": 7,
-        "ES": 6,
         "GB": 5,
         "CA": 5,
         "CH": 4,
@@ -1535,6 +1535,7 @@
         "UA": 1,
         "VN": 1,
         "UZ": 1,
+        "MA": 1,
         "KR": 1,
         "HR": 1
       },
@@ -1573,7 +1574,7 @@
         },
         {
           "month": "2026-12",
-          "units": 53
+          "units": 56
         }
       ],
       "updates": {
@@ -1583,35 +1584,19 @@
       "usage": {
         "source": "App Sessions Standard",
         "optInOnly": true,
+        "status": "error",
         "daily": [],
-        "weekly": [
-          {
-            "date": "2026-12-07",
-            "sessions": 31,
-            "deviceCountSum": 6,
-            "processingDate": "2026-12-18",
-            "provisional": false
-          }
-        ],
-        "monthly": [
-          {
-            "date": "2026-11-01",
-            "sessions": 45,
-            "deviceCountSum": 8,
-            "processingDate": "2026-12-05",
-            "provisional": false
-          }
-        ],
-        "status": "available"
+        "weekly": [],
+        "monthly": []
       }
     },
     {
       "id": "6827770032",
       "name": "Kidoo : Agenda familial",
       "bundleId": "com.achraftrabelsi.kidoo",
-      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/14/ed/5814ed0f-7108-323c-ef2d-d7936114174d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/95/a2/bb95a250-4302-affa-a726-b2b369fbf94d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "meta": {
-        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/14/ed/5814ed0f-7108-323c-ef2d-d7936114174d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+        "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/95/a2/bb95a250-4302-affa-a726-b2b369fbf94d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
         "releaseDate": "2026-11-09",
         "version": "1.3.0",
         "versionDate": "2026-11-23",
@@ -1631,10 +1616,6 @@
         "last7Days": 0,
         "last30Days": 5,
         "daily": [
-          {
-            "date": "2026-09-22",
-            "units": 0
-          },
           {
             "date": "2026-09-23",
             "units": 0
@@ -1990,6 +1971,10 @@
           {
             "date": "2026-12-20",
             "units": 0
+          },
+          {
+            "date": "2026-12-21",
+            "units": 0
           }
         ]
       },
@@ -2059,10 +2044,6 @@
         "last7Days": 0,
         "last30Days": 0,
         "daily": [
-          {
-            "date": "2026-09-22",
-            "units": 0
-          },
           {
             "date": "2026-09-23",
             "units": 0
@@ -2417,6 +2398,10 @@
           },
           {
             "date": "2026-12-20",
+            "units": 0
+          },
+          {
+            "date": "2026-12-21",
             "units": 0
           }
         ]
